@@ -74,10 +74,10 @@ $active_group = 'default';
 $query_builder = TRUE;
 
 $db['default'] = array(
-    'dsn'   => '',
-    'hostname' => 'localhost',
-    'username' => 'root',
-    'password' => '',
+    'dsn'      => '',
+    'hostname' => 'db',
+    'username' => 'ciuser',
+    'password' => 'cipassword',
     'database' => 'uas_rumahsakit',
     'dbdriver' => 'mysqli',
     'dbprefix' => '',
@@ -88,10 +88,13 @@ $db['default'] = array(
     'char_set' => 'utf8',
     'dbcollat' => 'utf8_general_ci',
     'swap_pre' => '',
-    'encrypt' => FALSE,
+    'encrypt'  => FALSE,
     'compress' => FALSE,
     'stricton' => FALSE,
     'failover' => array(),
     'save_queries' => TRUE
 );
+
+
+
 
